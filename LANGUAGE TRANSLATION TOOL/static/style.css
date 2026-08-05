@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, #93c5fd, transparent 30%),
+        radial-gradient(circle at bottom right, #c084fc, transparent 30%),
+        linear-gradient(135deg, #f8fafc, #eef2ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 650px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+textarea {
+    width: 100%;
+    height: 130px;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+}
+
+textarea:focus,
+select:focus {
+    border-color: #6366f1;
+}
+
+.counter {
+    text-align: right;
+    font-size: 14px;
+    color: #666;
+}
+
+.language-row {
+    display: grid;
+    grid-template-columns: 1fr 50px 1fr;
+    gap: 15px;
+    align-items: end;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    background: white;
+}
+
+.swap-btn {
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #111827;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.translate-btn,
+.clear-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.translate-btn {
+    background: #6366f1;
+    color: white;
+}
+
+.translate-btn:hover {
+    background: #4f46e5;
+}
+
+.clear-btn {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f0f4ff;
+    border-left: 5px solid #6366f1;
+    border-radius: 10px;
+}
+
+.result h2 {
+    margin-top: 0;
+}
+
+.result p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #111827;
+    color: white;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background: #374151;
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: 90%;
+        padding: 22px;
+    }
+
+    .language-row {
+        grid-template-columns: 1fr;
+    }
+
+    .swap-btn {
+        margin: auto;
+        width: 50px;
+    }
+}
